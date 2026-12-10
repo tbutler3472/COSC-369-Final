@@ -1,0 +1,44 @@
+[
+    {"question": "Can you tell me who is teaching CTEC 435?", "intent": "course_instructor"},
+    {"question": "Who is assigned to teach CTEC 350.170?", "intent": "course_instructor"},
+
+    {"question": "Which classes are on Adedoyin's teaching schedule?", "intent": "professor_courses"},
+    {"question": "What courses is Professor Agboli responsible for?", "intent": "professor_courses"},
+
+    {"question": "At what time does CTEC 435 begin?", "intent": "class_schedule"},
+    {"question": "On which weekdays does CTEC 350 meet?", "intent": "class_schedule"},
+
+    {"question": "Which room should I enter for CTEC 435?", "intent": "class_location"},
+    {"question": "Can you tell me the classroom for CTEC 350?", "intent": "class_location"},
+
+    {"question": "When would be a good time to visit Professor Adedoyin?", "intent": "office_hours"},
+    {"question": "During which hours is Professor Agboli free to meet?", "intent": "office_hours"},
+
+    {"question": "Can you tell me where Adedoyin's office is located?", "intent": "office_location"},
+    {"question": "What office number does Professor Agboli have?", "intent": "office_location"},
+
+    {"question": "Where can I send an email to Professor Adedoyin?", "intent": "faculty_contact"},
+    {"question": "Can you provide an email address for my instructor?", "intent": "faculty_contact"},
+
+    {"question": "Must I book a meeting before visiting Adedoyin?", "intent": "appointment_policy"},
+    {"question": "Am I allowed to stop by without an appointment?", "intent": "appointment_policy"},
+
+    {"question": "How many students signed up for CTEC 350.170?", "intent": "enrollment"},
+    {"question": "How large is the CTEC 435.170 class?", "intent": "enrollment"},
+
+    {"question": "What portion of my overall grade is the final exam?", "intent": "grading"},
+    {"question": "How heavily are quizzes weighted?", "intent": "grading"},
+
+    {"question": "Which subject will be discussed during week 2?", "intent": "course_timeline"},
+    {"question": "During which week is the project defense?", "intent": "course_timeline"},
+
+    {"question": "Are there penalties for turning in work after the deadline?", "intent": "syllabus_policy"},
+    {"question": "What rules apply to academic dishonesty?", "intent": "syllabus_policy"},
+
+    {"question": "Which books are required for the semester?", "intent": "general"},
+    {"question": "What skills should students gain from this class?", "intent": "general"},
+    {"question": "Are there any courses that begin after 6 PM?", "intent": "general"},
+    {"question": "Which professors have overlapping teaching times?", "intent": "general"},
+    {"question": "Can you summarize the syllabus?", "intent": "general"},
+    {"question": "Which instructors have morning availability?", "intent": "general"}
+]

@@ -1,0 +1,26 @@
+=== POPPER UNSEEN INTEGER TESTS ===
+
+2 | Predicted: [prime_power] | Expected: [prime_power] | PASS
+8 | Predicted: [prime_power] | Expected: [prime_power] | PASS
+9 | Predicted: [prime_power,semiprime] | Expected: [prime_power,semiprime] | PASS
+18 | Predicted: [] | Expected: [] | PASS
+21 | Predicted: [semiprime] | Expected: [semiprime] | PASS
+25 | Predicted: [prime_power,semiprime] | Expected: [prime_power,semiprime] | PASS
+28 | Predicted: [] | Expected: [] | PASS
+35 | Predicted: [semiprime] | Expected: [semiprime] | PASS
+64 | Predicted: [prime_power] | Expected: [prime_power] | PASS
+84 | Predicted: [] | Expected: [] | PASS
+110 | Predicted: [sphenic] | Expected: [sphenic] | PASS
+125 | Predicted: [prime_power] | Expected: [prime_power] | PASS
+130 | Predicted: [sphenic] | Expected: [sphenic] | PASS
+143 | Predicted: [semiprime] | Expected: [semiprime] | PASS
+169 | Predicted: [prime_power,semiprime] | Expected: [prime_power,semiprime] | PASS
+
+=== TEST RESULTS ===
+Correct: 15/15
+Accuracy: 100.00%
+
+=== OVERLAPPING CLASSIFICATIONS ===
+9: [prime_power,semiprime]
+25: [prime_power,semiprime]
+169: [prime_power,semiprime]

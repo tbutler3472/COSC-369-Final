@@ -1,0 +1,1198 @@
+[
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 350.170",
+            "Course Title": "Prin & Meth of Intru Det & Pre (7R1)",
+            "CR": "3",
+            "Days": "MW",
+            "Begin": "16:00:00",
+            "End": "18:50:00",
+            "Room": "108",
+            "Instructor 2025": "Adedoyin, Anthony",
+            "Enroll #": "22"
+        },
+        "text": "Sheet1: ID: CTEC 350.170; Course Title: Prin & Meth of Intru Det & Pre (7R1); CR: 3; Days: MW; Begin: 16:00:00; End: 18:50:00; Room: 108; Instructor 2025: Adedoyin, Anthony; Enroll #: 22"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 350.180",
+            "Course Title": "Prin & Meth of Intru Det & Pre (7R2)",
+            "CR": "3",
+            "Days": "MW",
+            "Begin": "16:00:00",
+            "End": "18:50:00",
+            "Room": "108",
+            "Instructor 2025": "Adedoyin, Anthony",
+            "Enroll #": "18"
+        },
+        "text": "Sheet1: ID: CTEC 350.180; Course Title: Prin & Meth of Intru Det & Pre (7R2); CR: 3; Days: MW; Begin: 16:00:00; End: 18:50:00; Room: 108; Instructor 2025: Adedoyin, Anthony; Enroll #: 18"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 435.170",
+            "Course Title": "UNIX System Administration (7R1)",
+            "CR": "3",
+            "Days": "MW",
+            "Begin": "19:00:00",
+            "End": "21:50:00",
+            "Room": "108",
+            "Instructor 2025": "Adedoyin, Anthony",
+            "Enroll #": "13"
+        },
+        "text": "Sheet1: ID: CTEC 435.170; Course Title: UNIX System Administration (7R1); CR: 3; Days: MW; Begin: 19:00:00; End: 21:50:00; Room: 108; Instructor 2025: Adedoyin, Anthony; Enroll #: 13"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 120.171",
+            "Course Title": "Prin of SecureCoding Using Jav (7R1)",
+            "CR": "4",
+            "Days": "MW",
+            "Begin": "17:00:00",
+            "End": "19:00:00",
+            "Room": "201/112",
+            "Instructor 2025": "Agboli, P.",
+            "Enroll #": "11"
+        },
+        "text": "Sheet1: ID: CTEC 120.171; Course Title: Prin of SecureCoding Using Jav (7R1); CR: 4; Days: MW; Begin: 17:00:00; End: 19:00:00; Room: 201/112; Instructor 2025: Agboli, P.; Enroll #: 11"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 300.170",
+            "Course Title": "Database Achitecture (7R1)",
+            "CR": "3",
+            "Days": "MW",
+            "Begin": "19:00:00",
+            "End": "21:50:00",
+            "Room": "112",
+            "Instructor 2025": "Agboli, P.",
+            "Enroll #": "8"
+        },
+        "text": "Sheet1: ID: CTEC 300.170; Course Title: Database Achitecture (7R1); CR: 3; Days: MW; Begin: 19:00:00; End: 21:50:00; Room: 112; Instructor 2025: Agboli, P.; Enroll #: 8"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 214.180",
+            "Course Title": "Client Operating Systs (7R2)",
+            "CR": "4",
+            "Days": "TR",
+            "Begin": "12:00:00",
+            "End": "15:40:00",
+            "Room": "109",
+            "Instructor 2025": "Baptiste, R.",
+            "Enroll #": "12"
+        },
+        "text": "Sheet1: ID: CTEC 214.180; Course Title: Client Operating Systs (7R2); CR: 4; Days: TR; Begin: 12:00:00; End: 15:40:00; Room: 109; Instructor 2025: Baptiste, R.; Enroll #: 12"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 302.170",
+            "Course Title": "Computer Networking (7R1)",
+            "CR": "3",
+            "Days": "TR",
+            "Begin": "16:00:00",
+            "End": "18:50:00",
+            "Room": "Dept",
+            "Instructor 2025": "Baptiste, R.",
+            "Enroll #": "24"
+        },
+        "text": "Sheet1: ID: CTEC 302.170; Course Title: Computer Networking (7R1); CR: 3; Days: TR; Begin: 16:00:00; End: 18:50:00; Room: Dept; Instructor 2025: Baptiste, R.; Enroll #: 24"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 302.180",
+            "Course Title": "Computer Networking (7R2)",
+            "CR": "3",
+            "Days": "TR",
+            "Begin": "16:00:00",
+            "End": "18:50:00",
+            "Room": "111",
+            "Instructor 2025": "Baptiste, R.",
+            "Enroll #": "19"
+        },
+        "text": "Sheet1: ID: CTEC 302.180; Course Title: Computer Networking (7R2); CR: 3; Days: TR; Begin: 16:00:00; End: 18:50:00; Room: 111; Instructor 2025: Baptiste, R.; Enroll #: 19"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 128.170",
+            "Course Title": "Discrete Structures - Big Data (7R1)",
+            "CR": "3",
+            "Days": "TR",
+            "Begin": "12:00:00",
+            "End": "14:50:00",
+            "Room": "Online",
+            "Instructor 2025": "Bemley",
+            "Enroll #": "16"
+        },
+        "text": "Sheet1: ID: CTEC 128.170; Course Title: Discrete Structures - Big Data (7R1); CR: 3; Days: TR; Begin: 12:00:00; End: 14:50:00; Room: Online; Instructor 2025: Bemley; Enroll #: 16"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 298.180",
+            "Course Title": "Symbolic Computation use BigDa (7R2)",
+            "CR": "3",
+            "Days": "TR",
+            "Begin": "16:00:00",
+            "End": "18:50:00",
+            "Room": "108",
+            "Instructor 2025": "Bemley, J",
+            "Enroll #": "5"
+        },
+        "text": "Sheet1: ID: CTEC 298.180; Course Title: Symbolic Computation use BigDa (7R2); CR: 3; Days: TR; Begin: 16:00:00; End: 18:50:00; Room: 108; Instructor 2025: Bemley, J; Enroll #: 5"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 671.555",
+            "Course Title": "Smart Integrated Systems  (7R1)",
+            "CR": "3",
+            "Days": "TR",
+            "Begin": "16:00:00",
+            "End": "18:50:00",
+            "Room": "Online",
+            "Instructor 2025": "Bemley, Jesse",
+            "Enroll #": "3"
+        },
+        "text": "Sheet1: ID: CTEC 671.555; Course Title: Smart Integrated Systems  (7R1); CR: 3; Days: TR; Begin: 16:00:00; End: 18:50:00; Room: Online; Instructor 2025: Bemley, Jesse; Enroll #: 3"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 711.555",
+            "Course Title": "IoT Capstone I (7R2)",
+            "CR": "3",
+            "Days": "MWF",
+            "Begin": "17:00:00",
+            "End": "17:00:00",
+            "Room": "Online",
+            "Instructor 2025": "Ruth Agada",
+            "Enroll #": "4"
+        },
+        "text": "Sheet1: ID: CTEC 711.555; Course Title: IoT Capstone I (7R2); CR: 3; Days: MWF; Begin: 17:00:00; End: 17:00:00; Room: Online; Instructor 2025: Ruth Agada; Enroll #: 4"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 720.555",
+            "Course Title": "Master's Thesis Research I (7R2)",
+            "CR": "3",
+            "Days": "MW",
+            "Begin": "19:00:00",
+            "End": "21:50:00",
+            "Room": "Online",
+            "Instructor 2025": "Bright, Marvin",
+            "Enroll #": "3"
+        },
+        "text": "Sheet1: ID: CTEC 720.555; Course Title: Master's Thesis Research I (7R2); CR: 3; Days: MW; Begin: 19:00:00; End: 21:50:00; Room: Online; Instructor 2025: Bright, Marvin; Enroll #: 3"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 721.555",
+            "Course Title": "Master's Thesis Research II  (7R2)",
+            "CR": "3",
+            "Days": "TR",
+            "Begin": "19:00:00",
+            "End": "09:50:00",
+            "Room": "Online",
+            "Instructor 2025": "Bright, Marvin",
+            "Enroll #": "4"
+        },
+        "text": "Sheet1: ID: CTEC 721.555; Course Title: Master's Thesis Research II  (7R2); CR: 3; Days: TR; Begin: 19:00:00; End: 09:50:00; Room: Online; Instructor 2025: Bright, Marvin; Enroll #: 4"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 424.555",
+            "Course Title": "Database Administration (7R2)",
+            "CR": "3",
+            "Days": "TR",
+            "Begin": "19:00:00",
+            "End": "21:50:00",
+            "Room": "Online",
+            "Instructor 2025": "Carter, Adrian D.",
+            "Enroll #": "5"
+        },
+        "text": "Sheet1: ID: CTEC 424.555; Course Title: Database Administration (7R2); CR: 3; Days: TR; Begin: 19:00:00; End: 21:50:00; Room: Online; Instructor 2025: Carter, Adrian D.; Enroll #: 5"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 445.170",
+            "Course Title": "Fund of Cryptography & Applica (7R1)",
+            "CR": "3",
+            "Days": "MW",
+            "Begin": "16:00:00",
+            "End": "18:50:00",
+            "Room": "111",
+            "Instructor 2025": "Carter, Adrian D.",
+            "Enroll #": "17"
+        },
+        "text": "Sheet1: ID: CTEC 445.170; Course Title: Fund of Cryptography & Applica (7R1); CR: 3; Days: MW; Begin: 16:00:00; End: 18:50:00; Room: 111; Instructor 2025: Carter, Adrian D.; Enroll #: 17"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 450.170",
+            "Course Title": "Case Studies in Comp Security (7R1)",
+            "CR": "3",
+            "Days": "MW",
+            "Begin": "19:00:00",
+            "End": "21:50:00",
+            "Room": "111",
+            "Instructor 2025": "Carter, Adrian D.",
+            "Enroll #": "11"
+        },
+        "text": "Sheet1: ID: CTEC 450.170; Course Title: Case Studies in Comp Security (7R1); CR: 3; Days: MW; Begin: 19:00:00; End: 21:50:00; Room: 111; Instructor 2025: Carter, Adrian D.; Enroll #: 11"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 305.170",
+            "Course Title": "Server Administration I (7R1)",
+            "CR": "3",
+            "Days": "TR",
+            "Begin": "16:00:00",
+            "End": "18:50:00",
+            "Room": "Dept",
+            "Instructor 2025": "Chery, Pierrot",
+            "Enroll #": "19"
+        },
+        "text": "Sheet1: ID: CTEC 305.170; Course Title: Server Administration I (7R1); CR: 3; Days: TR; Begin: 16:00:00; End: 18:50:00; Room: Dept; Instructor 2025: Chery, Pierrot; Enroll #: 19"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 305.180",
+            "Course Title": "Server Administration I (7R2)",
+            "CR": "3",
+            "Days": "TR",
+            "Begin": "16:00:00",
+            "End": "18:50:00",
+            "Room": "109",
+            "Instructor 2025": "Chery, Pierrot",
+            "Enroll #": "13"
+        },
+        "text": "Sheet1: ID: CTEC 305.180; Course Title: Server Administration I (7R2); CR: 3; Days: TR; Begin: 16:00:00; End: 18:50:00; Room: 109; Instructor 2025: Chery, Pierrot; Enroll #: 13"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 405.170",
+            "Course Title": "Server Administration II (7R1)",
+            "CR": "3",
+            "Days": "TR",
+            "Begin": "19:00:00",
+            "End": "21:50:00",
+            "Room": "109",
+            "Instructor 2025": "Chery, Pierrot",
+            "Enroll #": "13"
+        },
+        "text": "Sheet1: ID: CTEC 405.170; Course Title: Server Administration II (7R1); CR: 3; Days: TR; Begin: 19:00:00; End: 21:50:00; Room: 109; Instructor 2025: Chery, Pierrot; Enroll #: 13"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 226.180",
+            "Course Title": "Intro To Db Development (7R2)",
+            "CR": "3",
+            "Days": "TR",
+            "Begin": "19:00:00",
+            "End": "21:50:00",
+            "Room": "116",
+            "Instructor 2025": "Deal, Shawn",
+            "Enroll #": "6"
+        },
+        "text": "Sheet1: ID: CTEC 226.180; Course Title: Intro To Db Development (7R2); CR: 3; Days: TR; Begin: 19:00:00; End: 21:50:00; Room: 116; Instructor 2025: Deal, Shawn; Enroll #: 6"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 294.170",
+            "Course Title": "PC Architecture (7R1)",
+            "CR": "3",
+            "Days": "MW",
+            "Begin": "16:00:00",
+            "End": "18:50:00",
+            "Room": "112",
+            "Instructor 2025": "Dixon, Carl",
+            "Enroll #": "16"
+        },
+        "text": "Sheet1: ID: CTEC 294.170; Course Title: PC Architecture (7R1); CR: 3; Days: MW; Begin: 16:00:00; End: 18:50:00; Room: 112; Instructor 2025: Dixon, Carl; Enroll #: 16"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 294.180",
+            "Course Title": "PC Architecture (7R2)",
+            "CR": "3",
+            "Days": "MW",
+            "Begin": "16:00:00",
+            "End": "18:50:00",
+            "Room": "112",
+            "Instructor 2025": "Dixon, Carl",
+            "Enroll #": "12"
+        },
+        "text": "Sheet1: ID: CTEC 294.180; Course Title: PC Architecture (7R2); CR: 3; Days: MW; Begin: 16:00:00; End: 18:50:00; Room: 112; Instructor 2025: Dixon, Carl; Enroll #: 12"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 120.170",
+            "Course Title": "Prin of SecureCoding Using Jav (7R1)",
+            "CR": "4",
+            "Days": "MW",
+            "Begin": "12:00:00",
+            "End": "03:15:00",
+            "Room": "116",
+            "Instructor 2025": "Dr. Stone, D. B.",
+            "Enroll #": "2"
+        },
+        "text": "Sheet1: ID: CTEC 120.170; Course Title: Prin of SecureCoding Using Jav (7R1); CR: 4; Days: MW; Begin: 12:00:00; End: 03:15:00; Room: 116; Instructor 2025: Dr. Stone, D. B.; Enroll #: 2"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 125.555",
+            "Course Title": "Intro to Python programming (7R1)",
+            "CR": "3",
+            "Begin": "On-line Asynchronous Course",
+            "Room": "Online",
+            "Instructor 2025": "Dr. Stone, D. B.",
+            "Enroll #": "22"
+        },
+        "text": "Sheet1: ID: CTEC 125.555; Course Title: Intro to Python programming (7R1); CR: 3; Begin: On-line Asynchronous Course; Room: Online; Instructor 2025: Dr. Stone, D. B.; Enroll #: 22"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 125.556",
+            "Course Title": "Intro to Python programming (7R2)",
+            "CR": "3",
+            "Begin": "On-line Asynchronous Course",
+            "Room": "Online",
+            "Instructor 2025": "Dr. Stone, D. B.",
+            "Enroll #": "22"
+        },
+        "text": "Sheet1: ID: CTEC 125.556; Course Title: Intro to Python programming (7R2); CR: 3; Begin: On-line Asynchronous Course; Room: Online; Instructor 2025: Dr. Stone, D. B.; Enroll #: 22"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 324.555",
+            "Course Title": "Database Appl Dev (7R2)",
+            "CR": "3",
+            "Days": "MW",
+            "Begin": "16:00:00",
+            "End": "18:50:00",
+            "Room": "online",
+            "Instructor 2025": "Dr. Stone, D. B.",
+            "Enroll #": "2"
+        },
+        "text": "Sheet1: ID: CTEC 324.555; Course Title: Database Appl Dev (7R2); CR: 3; Days: MW; Begin: 16:00:00; End: 18:50:00; Room: online; Instructor 2025: Dr. Stone, D. B.; Enroll #: 2"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 111.172",
+            "Course Title": "Cybersecurity for All (7R1)",
+            "CR": "3",
+            "Days": "TR",
+            "Begin": "08:00:00",
+            "End": "10:50:00",
+            "Room": "111",
+            "Instructor 2025": "Eugene Harris",
+            "Enroll": "OS",
+            "Enroll #": "19"
+        },
+        "text": "Sheet1: ID: CTEC 111.172; Course Title: Cybersecurity for All (7R1); CR: 3; Days: TR; Begin: 08:00:00; End: 10:50:00; Room: 111; Instructor 2025: Eugene Harris; Enroll: OS; Enroll #: 19"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 114.172",
+            "Course Title": "Comp Tools & Environ (7R1)",
+            "CR": "3",
+            "Days": "TR",
+            "Begin": "16:00:00",
+            "End": "18:50:00",
+            "Room": "114",
+            "Instructor 2025": "Eugene T. Harris",
+            "Enroll #": "17"
+        },
+        "text": "Sheet1: ID: CTEC 114.172; Course Title: Comp Tools & Environ (7R1); CR: 3; Days: TR; Begin: 16:00:00; End: 18:50:00; Room: 114; Instructor 2025: Eugene T. Harris; Enroll #: 17"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 475.180",
+            "Course Title": "Cloud Computing (7R2)",
+            "CR": "3",
+            "Days": "MW",
+            "Begin": "19:00:00",
+            "End": "21:50:00",
+            "Room": "114",
+            "Instructor 2025": "Francis, Wilbert R.",
+            "Enroll #": "13"
+        },
+        "text": "Sheet1: ID: CTEC 475.180; Course Title: Cloud Computing (7R2); CR: 3; Days: MW; Begin: 19:00:00; End: 21:50:00; Room: 114; Instructor 2025: Francis, Wilbert R.; Enroll #: 13"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 111.173",
+            "Course Title": "Cybersecurity for All (7R1)",
+            "CR": "3",
+            "Days": "MW",
+            "Begin": "16:00:00",
+            "End": "18:50:00",
+            "Room": "Online",
+            "Instructor 2025": "Henri E. Cooper",
+            "Enroll": "OS",
+            "Enroll #": "22"
+        },
+        "text": "Sheet1: ID: CTEC 111.173; Course Title: Cybersecurity for All (7R1); CR: 3; Days: MW; Begin: 16:00:00; End: 18:50:00; Room: Online; Instructor 2025: Henri E. Cooper; Enroll: OS; Enroll #: 22"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 111.171",
+            "Course Title": "Cybersecurity for All (7R1)",
+            "CR": "3",
+            "Days": "MW",
+            "Begin": "08:00:00",
+            "End": "10:50:00",
+            "Room": "Online",
+            "Instructor 2025": "Staphord Bengesi",
+            "Enroll": "OS",
+            "Enroll #": "22"
+        },
+        "text": "Sheet1: ID: CTEC 111.171; Course Title: Cybersecurity for All (7R1); CR: 3; Days: MW; Begin: 08:00:00; End: 10:50:00; Room: Online; Instructor 2025: Staphord Bengesi; Enroll: OS; Enroll #: 22"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 393.555",
+            "Course Title": "Internet Prog II (7R2)",
+            "CR": "3",
+            "Days": "MW",
+            "Begin": "16:00:00",
+            "End": "18:50:00",
+            "Room": "Online",
+            "Instructor 2025": "Lamar, Courtney",
+            "Enroll #": "6"
+        },
+        "text": "Sheet1: ID: CTEC 393.555; Course Title: Internet Prog II (7R2); CR: 3; Days: MW; Begin: 16:00:00; End: 18:50:00; Room: Online; Instructor 2025: Lamar, Courtney; Enroll #: 6"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 426.170",
+            "Course Title": "Expert Systems Using Big Data (7R1)",
+            "CR": "3",
+            "Days": "MW",
+            "Begin": "19:00:00",
+            "End": "21:50:00",
+            "Room": "114",
+            "Instructor 2025": "Miller, Stephanie R.",
+            "Enroll #": "3"
+        },
+        "text": "Sheet1: ID: CTEC 426.170; Course Title: Expert Systems Using Big Data (7R1); CR: 3; Days: MW; Begin: 19:00:00; End: 21:50:00; Room: 114; Instructor 2025: Miller, Stephanie R.; Enroll #: 3"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 651.555",
+            "Course Title": "Internet of Things of Digital Res (7R1)",
+            "CR": "3",
+            "Days": "MW",
+            "Begin": "16:00:00",
+            "End": "18:50:00",
+            "Room": "Online",
+            "Instructor 2025": "Njeh, Felix",
+            "Enroll #": "3"
+        },
+        "text": "Sheet1: ID: CTEC 651.555; Course Title: Internet of Things of Digital Res (7R1); CR: 3; Days: MW; Begin: 16:00:00; End: 18:50:00; Room: Online; Instructor 2025: Njeh, Felix; Enroll #: 3"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 410.170",
+            "Course Title": "Internet Technology (7R1)",
+            "CR": "3",
+            "Days": "TR",
+            "Begin": "16:00:00",
+            "End": "18:50:00",
+            "Room": "201",
+            "Instructor 2025": "Okonofua, Henry",
+            "Enroll #": "15"
+        },
+        "text": "Sheet1: ID: CTEC 410.170; Course Title: Internet Technology (7R1); CR: 3; Days: TR; Begin: 16:00:00; End: 18:50:00; Room: 201; Instructor 2025: Okonofua, Henry; Enroll #: 15"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 410.180",
+            "Course Title": "Internet Technology (7R2)",
+            "CR": "3",
+            "Days": "TR",
+            "Begin": "16:00:00",
+            "End": "18:50:00",
+            "Room": "201",
+            "Instructor 2025": "Okonofua, Henry",
+            "Enroll #": "20"
+        },
+        "text": "Sheet1: ID: CTEC 410.180; Course Title: Internet Technology (7R2); CR: 3; Days: TR; Begin: 16:00:00; End: 18:50:00; Room: 201; Instructor 2025: Okonofua, Henry; Enroll #: 20"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 222.170",
+            "Course Title": "Linux Operating System (7R1)",
+            "CR": "3",
+            "Days": "TR",
+            "Begin": "19:00:00",
+            "End": "21:50:00",
+            "Room": "108",
+            "Instructor 2025": "Roberts, Curtis",
+            "Enroll #": "16"
+        },
+        "text": "Sheet1: ID: CTEC 222.170; Course Title: Linux Operating System (7R1); CR: 3; Days: TR; Begin: 19:00:00; End: 21:50:00; Room: 108; Instructor 2025: Roberts, Curtis; Enroll #: 16"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 335.170",
+            "Course Title": "Network Protocols (TCP/IP) (7R1)",
+            "CR": "3",
+            "Days": "TR",
+            "Begin": "16:00:00",
+            "End": "18:50:00",
+            "Room": "116",
+            "Instructor 2025": "Roberts, Curtis",
+            "Enroll #": "11"
+        },
+        "text": "Sheet1: ID: CTEC 335.170; Course Title: Network Protocols (TCP/IP) (7R1); CR: 3; Days: TR; Begin: 16:00:00; End: 18:50:00; Room: 116; Instructor 2025: Roberts, Curtis; Enroll #: 11"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 335.180",
+            "Course Title": "Network Protocols (TCP/IP) (7R2)",
+            "CR": "3",
+            "Days": "TR",
+            "Begin": "16:00:00",
+            "End": "18:50:00",
+            "Room": "116",
+            "Instructor 2025": "Roberts, Curtis",
+            "Enroll #": "22"
+        },
+        "text": "Sheet1: ID: CTEC 335.180; Course Title: Network Protocols (TCP/IP) (7R2); CR: 3; Days: TR; Begin: 16:00:00; End: 18:50:00; Room: 116; Instructor 2025: Roberts, Curtis; Enroll #: 22"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 345.170",
+            "Course Title": "Found of Comp and Network Secu (7R1)",
+            "CR": "3",
+            "Days": "MW",
+            "Begin": "17:00:00",
+            "End": "19:50:00",
+            "Room": "109",
+            "Instructor 2025": "Brett Tolbert",
+            "Enroll #": "11"
+        },
+        "text": "Sheet1: ID: CTEC 345.170; Course Title: Found of Comp and Network Secu (7R1); CR: 3; Days: MW; Begin: 17:00:00; End: 19:50:00; Room: 109; Instructor 2025: Brett Tolbert; Enroll #: 11"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 345.180",
+            "Course Title": "Found of Comp and Network Secu (7R2)",
+            "CR": "3",
+            "Days": "MW",
+            "Begin": "17:00:00",
+            "End": "19:50:00",
+            "Room": "111",
+            "Instructor 2025": "Brett Tolbert",
+            "Enroll #": "11"
+        },
+        "text": "Sheet1: ID: CTEC 345.180; Course Title: Found of Comp and Network Secu (7R2); CR: 3; Days: MW; Begin: 17:00:00; End: 19:50:00; Room: 111; Instructor 2025: Brett Tolbert; Enroll #: 11"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 402.170",
+            "Course Title": "Software and OS Security (7R1)",
+            "CR": "3",
+            "Days": "MW",
+            "Begin": "19:00:00",
+            "End": "21:50:00",
+            "Room": "Online",
+            "Instructor 2025": "Staphord Bengesi",
+            "Enroll #": "16"
+        },
+        "text": "Sheet1: ID: CTEC 402.170; Course Title: Software and OS Security (7R1); CR: 3; Days: MW; Begin: 19:00:00; End: 21:50:00; Room: Online; Instructor 2025: Staphord Bengesi; Enroll #: 16"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 402.180",
+            "Course Title": "Software and OS Security (7R2)",
+            "CR": "3",
+            "Days": "MW",
+            "Begin": "19:00:00",
+            "End": "21:50:00",
+            "Room": "Online",
+            "Instructor 2025": "Ruth Agada",
+            "Enroll #": "14"
+        },
+        "text": "Sheet1: ID: CTEC 402.180; Course Title: Software and OS Security (7R2); CR: 3; Days: MW; Begin: 19:00:00; End: 21:50:00; Room: Online; Instructor 2025: Ruth Agada; Enroll #: 14"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 435.180",
+            "Course Title": "UNIX System Administration (7R2)",
+            "CR": "3",
+            "Days": "MW",
+            "Begin": "19:00:00",
+            "End": "21:50:00",
+            "Room": "108",
+            "Instructor 2025": "Ruth Agada",
+            "Enroll #": "6"
+        },
+        "text": "Sheet1: ID: CTEC 435.180; Course Title: UNIX System Administration (7R2); CR: 3; Days: MW; Begin: 19:00:00; End: 21:50:00; Room: 108; Instructor 2025: Ruth Agada; Enroll #: 6"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 445.180",
+            "Course Title": "Fund of Cryptography & Applica (7R2)",
+            "CR": "3",
+            "Days": "MW",
+            "Begin": "16:00:00",
+            "End": "18:50:00",
+            "Room": "109",
+            "Instructor 2025": "Staphord Bengesi",
+            "Enroll #": "9"
+        },
+        "text": "Sheet1: ID: CTEC 445.180; Course Title: Fund of Cryptography & Applica (7R2); CR: 3; Days: MW; Begin: 16:00:00; End: 18:50:00; Room: 109; Instructor 2025: Staphord Bengesi; Enroll #: 9"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 450.180",
+            "Course Title": "Case Studies in Comp Security (7R2)",
+            "CR": "3",
+            "Days": "MW",
+            "Begin": "19:00:00",
+            "End": "21:50:00",
+            "Room": "111",
+            "Instructor 2025": "Loubna Dali",
+            "Enroll #": "11"
+        },
+        "text": "Sheet1: ID: CTEC 450.180; Course Title: Case Studies in Comp Security (7R2); CR: 3; Days: MW; Begin: 19:00:00; End: 21:50:00; Room: 111; Instructor 2025: Loubna Dali; Enroll #: 11"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 111.170",
+            "Course Title": "Cybersecurity for All (7R1)",
+            "CR": "3",
+            "Days": "TR",
+            "Begin": "09:00:00",
+            "End": "11:50:00",
+            "Room": "Online",
+            "Instructor 2025": "Loubna Dali",
+            "Enroll": "OS",
+            "Enroll #": "22"
+        },
+        "text": "Sheet1: ID: CTEC 111.170; Course Title: Cybersecurity for All (7R1); CR: 3; Days: TR; Begin: 09:00:00; End: 11:50:00; Room: Online; Instructor 2025: Loubna Dali; Enroll: OS; Enroll #: 22"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 220.170",
+            "Course Title": "Adv Secure Coding Using Java (7R1)",
+            "CR": "4",
+            "Days": "MW",
+            "Begin": "11:00:00",
+            "End": "13:50:00",
+            "Room": "114",
+            "Instructor 2025": "Vega, J.",
+            "Enroll #": "15"
+        },
+        "text": "Sheet1: ID: CTEC 220.170; Course Title: Adv Secure Coding Using Java (7R1); CR: 4; Days: MW; Begin: 11:00:00; End: 13:50:00; Room: 114; Instructor 2025: Vega, J.; Enroll #: 15"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 220.180",
+            "Course Title": "Adv Secure Coding Using Java (7R2)",
+            "CR": "4",
+            "Days": "MW",
+            "Begin": "11:00:00",
+            "End": "13:50:00",
+            "Room": "114",
+            "Instructor 2025": "Vega, J.",
+            "Enroll #": "10"
+        },
+        "text": "Sheet1: ID: CTEC 220.180; Course Title: Adv Secure Coding Using Java (7R2); CR: 4; Days: MW; Begin: 11:00:00; End: 13:50:00; Room: 114; Instructor 2025: Vega, J.; Enroll #: 10"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 230.180",
+            "Course Title": "Application of Data Structures (7R2)",
+            "CR": "4",
+            "Days": "MW",
+            "Begin": "16:00:00",
+            "End": "18:50:00",
+            "Room": "114",
+            "Instructor 2025": "Vega, J.",
+            "Enroll #": "12"
+        },
+        "text": "Sheet1: ID: CTEC 230.180; Course Title: Application of Data Structures (7R2); CR: 4; Days: MW; Begin: 16:00:00; End: 18:50:00; Room: 114; Instructor 2025: Vega, J.; Enroll #: 12"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 114.170",
+            "Course Title": "Comp Tools & Environ (7R1)",
+            "CR": "3",
+            "Days": "MW",
+            "Begin": "16:00:00",
+            "End": "18:50:00",
+            "Room": "116",
+            "Instructor 2025": "Victoria Lee",
+            "Enroll": "OS",
+            "Enroll #": "23"
+        },
+        "text": "Sheet1: ID: CTEC 114.170; Course Title: Comp Tools & Environ (7R1); CR: 3; Days: MW; Begin: 16:00:00; End: 18:50:00; Room: 116; Instructor 2025: Victoria Lee; Enroll: OS; Enroll #: 23"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 128.180",
+            "Course Title": "Discrete Structures - Big Data (7R2)",
+            "CR": "3",
+            "Days": "TR",
+            "Begin": "16:00:00",
+            "End": "18:50:00",
+            "Room": "Online",
+            "Instructor 2025": "Wilson, Marcella J.",
+            "Enroll #": "9"
+        },
+        "text": "Sheet1: ID: CTEC 128.180; Course Title: Discrete Structures - Big Data (7R2); CR: 3; Days: TR; Begin: 16:00:00; End: 18:50:00; Room: Online; Instructor 2025: Wilson, Marcella J.; Enroll #: 9"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 230.170",
+            "Course Title": "Application of Data Structures (7R1)",
+            "CR": "4",
+            "Days": "TR",
+            "Begin": "11:00:00",
+            "End": "14:40:00",
+            "Room": "114",
+            "Instructor 2025": "Wilson, Marcella J.",
+            "Enroll #": "14"
+        },
+        "text": "Sheet1: ID: CTEC 230.170; Course Title: Application of Data Structures (7R1); CR: 4; Days: TR; Begin: 11:00:00; End: 14:40:00; Room: 114; Instructor 2025: Wilson, Marcella J.; Enroll #: 14"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 293.170",
+            "Course Title": "Edge Technology (7R1)",
+            "CR": "3",
+            "Days": "MW",
+            "Begin": "16:00:00",
+            "End": "18:50:00",
+            "Room": "114",
+            "Instructor 2025": "Wilson, Marcella J.",
+            "Enroll #": "5"
+        },
+        "text": "Sheet1: ID: CTEC 293.170; Course Title: Edge Technology (7R1); CR: 3; Days: MW; Begin: 16:00:00; End: 18:50:00; Room: 114; Instructor 2025: Wilson, Marcella J.; Enroll #: 5"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 415.180",
+            "Course Title": "Edge Computing (7R2)",
+            "CR": "3",
+            "Days": "TR",
+            "Begin": "10:00:00",
+            "End": "12:50:00",
+            "Room": "114",
+            "Instructor 2025": "Wilson, Marcella J.",
+            "Enroll #": "16"
+        },
+        "text": "Sheet1: ID: CTEC 415.180; Course Title: Edge Computing (7R2); CR: 3; Days: TR; Begin: 10:00:00; End: 12:50:00; Room: 114; Instructor 2025: Wilson, Marcella J.; Enroll #: 16"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Sheet1",
+        "fields": {
+            "ID": "CTEC 369.100",
+            "Course Title": "Software Engineering (7R2)",
+            "CR": "3",
+            "Days": "TR",
+            "Begin": "09:30:00",
+            "End": "10:45:00",
+            "Room": "108",
+            "Instructor 2025": "Appolo Tankeh",
+            "Enroll #": "8"
+        },
+        "text": "Sheet1: ID: CTEC 369.100; Course Title: Software Engineering (7R2); CR: 3; Days: TR; Begin: 09:30:00; End: 10:45:00; Room: 108; Instructor 2025: Appolo Tankeh; Enroll #: 8"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Faculty_Info",
+        "fields": {
+            "Professor": "Adedoyin, Anthony",
+            "Department": "Computer Science & Technology",
+            "Email (generated, unverified)": "aadedoyin@bowiestate.edu",
+            "Office Days (sample)": "monday,wednesday",
+            "Office Hours (sample)": "13:00-14:30",
+            "Office Location (sample)": "Sample CS Office 201",
+            "Appointment Policy (sample)": "By appointment",
+            "Data Status": "DEMONSTRATION ONLY - not verified"
+        },
+        "text": "Faculty_Info: Professor: Adedoyin, Anthony; Department: Computer Science & Technology; Email (generated, unverified): aadedoyin@bowiestate.edu; Office Days (sample): monday,wednesday; Office Hours (sample): 13:00-14:30; Office Location (sample): Sample CS Office 201; Appointment Policy (sample): By appointment; Data Status: DEMONSTRATION ONLY - not verified"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Faculty_Info",
+        "fields": {
+            "Professor": "Agboli, P.",
+            "Department": "Computer Science & Technology",
+            "Office Days (sample)": "tuesday,thursday",
+            "Office Hours (sample)": "11:00-12:30",
+            "Office Location (sample)": "Sample CS Office 202",
+            "Appointment Policy (sample)": "By appointment",
+            "Data Status": "DEMONSTRATION ONLY - not verified"
+        },
+        "text": "Faculty_Info: Professor: Agboli, P.; Department: Computer Science & Technology; Office Days (sample): tuesday,thursday; Office Hours (sample): 11:00-12:30; Office Location (sample): Sample CS Office 202; Appointment Policy (sample): By appointment; Data Status: DEMONSTRATION ONLY - not verified"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Faculty_Info",
+        "fields": {
+            "Professor": "Baptiste, R.",
+            "Department": "Computer Science & Technology",
+            "Office Location (sample)": "Sample CS Office 203",
+            "Appointment Policy (sample)": "By appointment",
+            "Data Status": "DEMONSTRATION ONLY - not verified"
+        },
+        "text": "Faculty_Info: Professor: Baptiste, R.; Department: Computer Science & Technology; Office Location (sample): Sample CS Office 203; Appointment Policy (sample): By appointment; Data Status: DEMONSTRATION ONLY - not verified"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Faculty_Info",
+        "fields": {
+            "Professor": "Bemley",
+            "Department": "Computer Science & Technology",
+            "Office Days (sample)": "friday",
+            "Office Hours (sample)": "10:00-11:30",
+            "Appointment Policy (sample)": "By appointment",
+            "Data Status": "DEMONSTRATION ONLY - not verified"
+        },
+        "text": "Faculty_Info: Professor: Bemley; Department: Computer Science & Technology; Office Days (sample): friday; Office Hours (sample): 10:00-11:30; Appointment Policy (sample): By appointment; Data Status: DEMONSTRATION ONLY - not verified"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Faculty_Info",
+        "fields": {
+            "Professor": "Bemley, J",
+            "Department": "Computer Science & Technology",
+            "Office Days (sample)": "monday,wednesday",
+            "Office Hours (sample)": "13:00-14:30",
+            "Office Location (sample)": "Sample CS Office 205",
+            "Appointment Policy (sample)": "By appointment",
+            "Data Status": "DEMONSTRATION ONLY - not verified"
+        },
+        "text": "Faculty_Info: Professor: Bemley, J; Department: Computer Science & Technology; Office Days (sample): monday,wednesday; Office Hours (sample): 13:00-14:30; Office Location (sample): Sample CS Office 205; Appointment Policy (sample): By appointment; Data Status: DEMONSTRATION ONLY - not verified"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Faculty_Info",
+        "fields": {
+            "Professor": "Bemley, Jesse",
+            "Department": "Computer Science & Technology",
+            "Email (generated, unverified)": "jbemley@bowiestate.edu",
+            "Office Location (sample)": "Sample CS Office 206",
+            "Appointment Policy (sample)": "By appointment",
+            "Data Status": "DEMONSTRATION ONLY - not verified"
+        },
+        "text": "Faculty_Info: Professor: Bemley, Jesse; Department: Computer Science & Technology; Email (generated, unverified): jbemley@bowiestate.edu; Office Location (sample): Sample CS Office 206; Appointment Policy (sample): By appointment; Data Status: DEMONSTRATION ONLY - not verified"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Faculty_Info",
+        "fields": {
+            "Professor": "Ruth Agada",
+            "Department": "Computer Science & Technology",
+            "Email (generated, unverified)": "ragada@bowiestate.edu",
+            "Office Days (sample)": "wednesday",
+            "Office Hours (sample)": "14:00-15:30",
+            "Office Location (sample)": "Sample CS Office 207",
+            "Appointment Policy (sample)": "By appointment",
+            "Data Status": "DEMONSTRATION ONLY - not verified"
+        },
+        "text": "Faculty_Info: Professor: Ruth Agada; Department: Computer Science & Technology; Email (generated, unverified): ragada@bowiestate.edu; Office Days (sample): wednesday; Office Hours (sample): 14:00-15:30; Office Location (sample): Sample CS Office 207; Appointment Policy (sample): By appointment; Data Status: DEMONSTRATION ONLY - not verified"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Faculty_Info",
+        "fields": {
+            "Professor": "Bright, Marvin",
+            "Department": "Computer Science & Technology",
+            "Email (generated, unverified)": "mbright@bowiestate.edu",
+            "Office Days (sample)": "friday",
+            "Office Hours (sample)": "10:00-11:30",
+            "Office Location (sample)": "Sample CS Office 208",
+            "Appointment Policy (sample)": "By appointment",
+            "Data Status": "DEMONSTRATION ONLY - not verified"
+        },
+        "text": "Faculty_Info: Professor: Bright, Marvin; Department: Computer Science & Technology; Email (generated, unverified): mbright@bowiestate.edu; Office Days (sample): friday; Office Hours (sample): 10:00-11:30; Office Location (sample): Sample CS Office 208; Appointment Policy (sample): By appointment; Data Status: DEMONSTRATION ONLY - not verified"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Faculty_Info",
+        "fields": {
+            "Professor": "Carter, Adrian D.",
+            "Department": "Computer Science & Technology",
+            "Email (generated, unverified)": "acarter@bowiestate.edu",
+            "Office Days (sample)": "monday,wednesday",
+            "Office Hours (sample)": "13:00-14:30",
+            "Appointment Policy (sample)": "By appointment",
+            "Data Status": "DEMONSTRATION ONLY - not verified"
+        },
+        "text": "Faculty_Info: Professor: Carter, Adrian D.; Department: Computer Science & Technology; Email (generated, unverified): acarter@bowiestate.edu; Office Days (sample): monday,wednesday; Office Hours (sample): 13:00-14:30; Appointment Policy (sample): By appointment; Data Status: DEMONSTRATION ONLY - not verified"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Faculty_Info",
+        "fields": {
+            "Professor": "Chery, Pierrot",
+            "Department": "Computer Science & Technology",
+            "Email (generated, unverified)": "pchery@bowiestate.edu",
+            "Office Days (sample)": "tuesday,thursday",
+            "Office Hours (sample)": "11:00-12:30",
+            "Office Location (sample)": "Sample CS Office 210",
+            "Appointment Policy (sample)": "By appointment",
+            "Data Status": "DEMONSTRATION ONLY - not verified"
+        },
+        "text": "Faculty_Info: Professor: Chery, Pierrot; Department: Computer Science & Technology; Email (generated, unverified): pchery@bowiestate.edu; Office Days (sample): tuesday,thursday; Office Hours (sample): 11:00-12:30; Office Location (sample): Sample CS Office 210; Appointment Policy (sample): By appointment; Data Status: DEMONSTRATION ONLY - not verified"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Faculty_Info",
+        "fields": {
+            "Professor": "Deal, Shawn",
+            "Department": "Computer Science & Technology",
+            "Email (generated, unverified)": "sdeal@bowiestate.edu",
+            "Office Days (sample)": "wednesday",
+            "Office Hours (sample)": "14:00-15:30",
+            "Office Location (sample)": "Sample CS Office 211",
+            "Appointment Policy (sample)": "By appointment",
+            "Data Status": "DEMONSTRATION ONLY - not verified"
+        },
+        "text": "Faculty_Info: Professor: Deal, Shawn; Department: Computer Science & Technology; Email (generated, unverified): sdeal@bowiestate.edu; Office Days (sample): wednesday; Office Hours (sample): 14:00-15:30; Office Location (sample): Sample CS Office 211; Appointment Policy (sample): By appointment; Data Status: DEMONSTRATION ONLY - not verified"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Faculty_Info",
+        "fields": {
+            "Professor": "Dixon, Carl",
+            "Department": "Computer Science & Technology",
+            "Email (generated, unverified)": "cdixon@bowiestate.edu",
+            "Office Days (sample)": "friday",
+            "Office Hours (sample)": "10:00-11:30",
+            "Office Location (sample)": "Sample CS Office 212",
+            "Appointment Policy (sample)": "By appointment",
+            "Data Status": "DEMONSTRATION ONLY - not verified"
+        },
+        "text": "Faculty_Info: Professor: Dixon, Carl; Department: Computer Science & Technology; Email (generated, unverified): cdixon@bowiestate.edu; Office Days (sample): friday; Office Hours (sample): 10:00-11:30; Office Location (sample): Sample CS Office 212; Appointment Policy (sample): By appointment; Data Status: DEMONSTRATION ONLY - not verified"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Faculty_Info",
+        "fields": {
+            "Professor": "Dr. Stone, D. B.",
+            "Department": "Computer Science & Technology",
+            "Office Location (sample)": "Sample CS Office 213",
+            "Appointment Policy (sample)": "By appointment",
+            "Data Status": "DEMONSTRATION ONLY - not verified"
+        },
+        "text": "Faculty_Info: Professor: Dr. Stone, D. B.; Department: Computer Science & Technology; Office Location (sample): Sample CS Office 213; Appointment Policy (sample): By appointment; Data Status: DEMONSTRATION ONLY - not verified"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Faculty_Info",
+        "fields": {
+            "Professor": "Eugene Harris",
+            "Department": "Computer Science & Technology",
+            "Email (generated, unverified)": "eharris@bowiestate.edu",
+            "Office Days (sample)": "tuesday,thursday",
+            "Office Hours (sample)": "11:00-12:30",
+            "Office Location (sample)": "Sample CS Office 214",
+            "Appointment Policy (sample)": "By appointment",
+            "Data Status": "DEMONSTRATION ONLY - not verified"
+        },
+        "text": "Faculty_Info: Professor: Eugene Harris; Department: Computer Science & Technology; Email (generated, unverified): eharris@bowiestate.edu; Office Days (sample): tuesday,thursday; Office Hours (sample): 11:00-12:30; Office Location (sample): Sample CS Office 214; Appointment Policy (sample): By appointment; Data Status: DEMONSTRATION ONLY - not verified"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Faculty_Info",
+        "fields": {
+            "Professor": "Eugene T. Harris",
+            "Department": "Computer Science & Technology",
+            "Office Days (sample)": "wednesday",
+            "Office Hours (sample)": "14:00-15:30",
+            "Office Location (sample)": "Sample CS Office 215",
+            "Appointment Policy (sample)": "By appointment",
+            "Data Status": "DEMONSTRATION ONLY - not verified"
+        },
+        "text": "Faculty_Info: Professor: Eugene T. Harris; Department: Computer Science & Technology; Office Days (sample): wednesday; Office Hours (sample): 14:00-15:30; Office Location (sample): Sample CS Office 215; Appointment Policy (sample): By appointment; Data Status: DEMONSTRATION ONLY - not verified"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Faculty_Info",
+        "fields": {
+            "Professor": "Francis, Wilbert R.",
+            "Department": "Computer Science & Technology",
+            "Email (generated, unverified)": "wfrancis@bowiestate.edu",
+            "Office Days (sample)": "friday",
+            "Office Hours (sample)": "10:00-11:30",
+            "Appointment Policy (sample)": "By appointment",
+            "Data Status": "DEMONSTRATION ONLY - not verified"
+        },
+        "text": "Faculty_Info: Professor: Francis, Wilbert R.; Department: Computer Science & Technology; Email (generated, unverified): wfrancis@bowiestate.edu; Office Days (sample): friday; Office Hours (sample): 10:00-11:30; Appointment Policy (sample): By appointment; Data Status: DEMONSTRATION ONLY - not verified"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Faculty_Info",
+        "fields": {
+            "Professor": "Henri E. Cooper",
+            "Department": "Computer Science & Technology",
+            "Email (generated, unverified)": "hcooper@bowiestate.edu",
+            "Office Days (sample)": "monday,wednesday",
+            "Office Hours (sample)": "13:00-14:30",
+            "Office Location (sample)": "Sample CS Office 217",
+            "Appointment Policy (sample)": "By appointment",
+            "Data Status": "DEMONSTRATION ONLY - not verified"
+        },
+        "text": "Faculty_Info: Professor: Henri E. Cooper; Department: Computer Science & Technology; Email (generated, unverified): hcooper@bowiestate.edu; Office Days (sample): monday,wednesday; Office Hours (sample): 13:00-14:30; Office Location (sample): Sample CS Office 217; Appointment Policy (sample): By appointment; Data Status: DEMONSTRATION ONLY - not verified"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Faculty_Info",
+        "fields": {
+            "Professor": "Staphord Bengesi",
+            "Department": "Computer Science & Technology",
+            "Email (generated, unverified)": "sbengesi@bowiestate.edu",
+            "Office Location (sample)": "Sample CS Office 218",
+            "Appointment Policy (sample)": "By appointment",
+            "Data Status": "DEMONSTRATION ONLY - not verified"
+        },
+        "text": "Faculty_Info: Professor: Staphord Bengesi; Department: Computer Science & Technology; Email (generated, unverified): sbengesi@bowiestate.edu; Office Location (sample): Sample CS Office 218; Appointment Policy (sample): By appointment; Data Status: DEMONSTRATION ONLY - not verified"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Faculty_Info",
+        "fields": {
+            "Professor": "Lamar, Courtney",
+            "Department": "Computer Science & Technology",
+            "Email (generated, unverified)": "clamar@bowiestate.edu",
+            "Office Days (sample)": "wednesday",
+            "Office Hours (sample)": "14:00-15:30",
+            "Office Location (sample)": "Sample CS Office 219",
+            "Appointment Policy (sample)": "By appointment",
+            "Data Status": "DEMONSTRATION ONLY - not verified"
+        },
+        "text": "Faculty_Info: Professor: Lamar, Courtney; Department: Computer Science & Technology; Email (generated, unverified): clamar@bowiestate.edu; Office Days (sample): wednesday; Office Hours (sample): 14:00-15:30; Office Location (sample): Sample CS Office 219; Appointment Policy (sample): By appointment; Data Status: DEMONSTRATION ONLY - not verified"
+    },
+    {
+        "source": "Enrollment info.xlsx",
+        "section": "Faculty_Info",
+        "fields": {
+            "Professor": "Miller, Stephanie R.",
+            "Department": "Computer Science & Technology",
+            "Email (generated, unverified)": "smiller@bowiestate.edu",
+            "Office Days (sample)": "friday",
+            "Office Hours (sample)": "10:00-11:30",
+            "Office Location (sample)": "Sample CS Office 220",
+            "Appointment Policy (sample)": "By appointment",
+            "Data Status": "DEMONSTRATION ONLY - not verified"
+        },
+        "text": "Faculty_Info: Professor: Miller, Stephanie R.; Department: Computer Science & Technology; Email (generated, unverified): smiller@bowiestate.edu; Office Days (sample): friday; Office Hours (sample): 10:00-11:30; Office Location (sample): Sample CS Office 220; Appointment Policy (sample): By appointment; Data Status: DEMONSTRATION ONLY - not verified"
+    }
+]

@@ -1,0 +1,11 @@
+1.8s Generating partial hypotheses of size: 2
+1.8s Generating partial hypotheses of size: 3
+1.8s ********************
+1.8s New best hypothesis:
+1.8s tp:5 fn:0 tn:10 fp:0 size:3
+1.8s sphenic(V0):- three_distinct_factors(V0),all_exponents_one(V0).
+1.8s ********************
+1.8s ********** SOLUTION **********
+1.8s Precision:1.00 Recall:1.00 TP:5 FN:0 TN:10 FP:0 Size:3
+1.8s sphenic(V0):- three_distinct_factors(V0),all_exponents_one(V0).
+1.8s ******************************

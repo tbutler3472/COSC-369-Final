@@ -1,0 +1,15 @@
+neg(semiprime(7)).
+neg(semiprime(12)).
+pos(semiprime(15)).
+neg(semiprime(16)).
+neg(semiprime(27)).
+neg(semiprime(30)).
+neg(semiprime(36)).
+neg(semiprime(42)).
+pos(semiprime(49)).
+neg(semiprime(60)).
+neg(semiprime(66)).
+neg(semiprime(70)).
+pos(semiprime(77)).
+neg(semiprime(105)).
+pos(semiprime(121)).
